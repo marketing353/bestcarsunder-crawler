@@ -1,0 +1,47 @@
+name: Nightly dealer crawl (Canada)
+
+on:
+  schedule:
+    - cron: "13 7 * * *"   # 07:13 UTC = 2:13 AM Toronto (EST)
+  workflow_dispatch: {}
+
+concurrency:
+  group: crawl
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      # The database lives in the Actions cache, not in this public repo.
+      - name: Restore database
+        uses: actions/cache/restore@v4
+        with:
+          path: data
+          key: listings-db-${{ github.run_id }}
+          restore-keys: listings-db-
+
+      - name: Crawl dealers
+        env:
+          CRAWLER_UA: ${{ vars.CRAWLER_UA || 'BestCarsUnderBot/0.1 (+https://bestcarsunder.ca/bot)' }}
+        run: python crawler.py
+
+      - name: Save database
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: data
+          key: listings-db-${{ github.run_id }}
