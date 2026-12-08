@@ -1,1 +1,410 @@
 dealer_id,name,website,province,city
+barrieford.com,Barrie Ford,https://www.barrieford.com,ON,Barrie
+bayfieldford.com,Bayfield Ford Lincoln,https://www.bayfieldford.com,ON,Barrie
+georgianbmw.ca,Georgian BMW Mini,https://www.georgianbmw.ca,ON,Barrie
+georgianchevrolet.com,Georgian Chevrolet Buick GMC,https://www.georgianchevrolet.com,ON,Barrie
+smautosales.net,S.M. Auto Sales,https://www.smautosales.net,ON,Barrie
+thamesautosales.ca,Thames Auto,https://thamesautosales.ca,ON,Belmont
+boltonhonda.ca,Bolton Honda,https://www.boltonhonda.ca,ON,Bolton
+boltontoyota.ca,Bolton Toyota,https://www.boltontoyota.ca,ON,Bolton
+caledonchrysler.ca,CarHub Caledon Chrysler,https://www.caledonchrysler.ca,ON,Bolton
+finesford.ca,Fines Ford Lincoln,https://www.finesford.ca,ON,Bolton
+22gautosales.com,22G Auto Sales,https://www.22gautosales.com,ON,Brampton
+bramgatevw.ca,Bramgate Volkswagen,https://www.bramgatevw.ca,ON,Brampton
+myfamilyhonda.com,Family Honda,https://www.myfamilyhonda.com,ON,Brampton
+frostgm.com,Frost Chevrolet Buick GMC Cadillac,http://www.frostgm.com,ON,Brampton
+mercedes-benzbrampton.ca,Mercedes-Benz Brampton,http://www.mercedes-benzbrampton.ca,ON,Brampton
+northwestlexus.com,Northwest Lexus,https://www.northwestlexus.com,ON,Brampton
+northwesttoyota.ca,Northwest Toyota,https://www.northwesttoyota.ca,ON,Brampton
+pag.ca,Parkland Pre-Owned Center,http://www.pag.ca,ON,Brampton
+policaroacura.ca,Policaro Acura,https://www.policaroacura.ca,ON,Brampton
+policarobmw.ca,Policaro BMW,https://www.policarobmw.ca,ON,Brampton
+vipmotorscanada.ca,VIP Motors,https://www.vipmotorscanada.ca,ON,Brampton
+burlingtontoyota.com,Burlington Toyota,https://www.burlingtontoyota.com,ON,Burlington
+platinumrvsales.com,Platinum RV,https://platinumrvsales.com,ON,Caledon
+cindoraautosales.ca,Cindora Automotive Sales,http://www.cindoraautosales.ca,ON,Caledonia
+jiyashauto.com,Jiyash Auto,https://www.jiyashauto.com,ON,Cambridge
+jacksusedcarsautobody.com,Jack's Used Cars & Auto Body,https://www.jacksusedcarsautobody.com,ON,Chatham
+billspencerchevrolet.com,Bill Spencer Chevrolet,https://www.billspencerchevrolet.com,ON,Cobourg
+bluemountainhonda.com,Leggat Blue Mountain Honda,https://www.bluemountainhonda.com,ON,Collingwood
+autopiacars.ca,Autopia Cars,https://www.autopiacars.ca,ON,Concord
+thornhilltoyota.com,Thornhill Toyota,https://www.thornhilltoyota.com,ON,Concord
+acurasherway.com,Acura Sherway,https://www.acurasherway.com,ON,Etobicoke
+gtamotorcars.com,GTA Motorcars Inc,https://www.gtamotorcars.com,ON,Etobicoke
+islingtonchrysler.ca,Islington Chrysler Jeep Dodge Ram,https://www.islingtonchrysler.ca,ON,Etobicoke
+audiqueensway.ca,Queensway Audi,https://audiqueensway.ca,ON,Etobicoke
+sherwaynissan.com,Sherway Nissan,https://www.sherwaynissan.com,ON,Etobicoke
+thorncrest.com,Thorncrest Ford,https://thorncrest.com,ON,Etobicoke
+volvocarsmetrowest.com,Volvo Cars Metro West,https://www.volvocarsmetrowest.com,ON,Etobicoke
+melitaauto.com,Melita Auto Sales,https://www.melitaauto.com,ON,Fergus
+reliableford.com,Reliable Ford,http://www.reliableford.com,ON,Fergus
+bernardsqualitycars.com,Bernard's Quality Cars,https://www.bernardsqualitycars.com,ON,Flesherton
+fortfrancesgm.com,Fort Frances GM,https://www.fortfrancesgm.com,ON,Fort Frances
+willschev.com,Wills Chevrolet Buick GMC,https://www.willschev.com,ON,Grimsby
+guelphhyundai.com,Guelph Hyundai,https://www.guelphhyundai.com,ON,Guelph
+guelphnissan.com,Guelph Nissan,https://www.guelphnissan.com,ON,Guelph
+guelphtoyota.com,Guelph Toyota,https://www.guelphtoyota.com,ON,Guelph
+shopwilsons.com,Mark Wilson's Better Used Cars,https://www.shopwilsons.com,ON,Guelph
+murraysgarage.ca,Murray's Garage,https://www.murraysgarage.ca,ON,Guelph
+troystoys.net,Troy's Toys,https://www.troystoys.net,ON,Guelph
+currychevrolet.ca,Curry Motors,https://www.currychevrolet.ca,ON,Haliburton
+haliburtonchrysler.ca,Haliburton Chrysler,https://www.haliburtonchrysler.ca,ON,Haliburton
+legendarymotorcar.com,Legendary Motorcar Company,https://legendarymotorcar.com,ON,Halton Hills
+dewildtmarine.com,Dewildt Marine & Powersports,https://dewildtmarine.com,ON,Hamilton
+hamiltonhyundai.ca,Hamilton Hyundai,https://hamiltonhyundai.ca,ON,Hamilton
+mountainhyundai.com,Mountain Hyundai,https://www.mountainhyundai.com,ON,Hamilton
+hawkesburychrysler.com,Hawkesbury Chrysler,https://hawkesburychrysler.com,ON,Hawkesbury
+hawkesburyhyundai.com,Hawkesbury Hyundai,https://hawkesburyhyundai.com,ON,Hawkesbury
+hawkesburymazda.com,Hawkesbury Mazda,https://hawkesburymazda.com,ON,Hawkesbury
+hawkesburytoyota.com,Hawkesbury Toyota,https://hawkesburytoyota.com,ON,Hawkesbury
+rendezvousnissan.com,Rendezvous Nissan,https://www.rendezvousnissan.com,ON,Hawkesbury
+drivecreditcanada.ca,Drive Credit Canada,https://www.drivecreditcanada.ca,ON,Huntsville
+400chryslerdealer.com,400 Chrysler,https://www.400chryslerdealer.com,ON,Innisfil
+audibarrie.ca,Audi Barrie,https://www.audibarrie.ca,ON,Innisfil
+barriesubaru.com,Barrie Subaru,https://www.barriesubaru.com,ON,Innisfil
+mercedes-benz-barrie.ca,Mercedes-Benz Barrie,https://www.mercedes-benz-barrie.ca,ON,Innisfil
+carcluboutlet.ca,Car Club Outlet,https://www.carcluboutlet.ca,ON,Kingston
+carcreditkingston.com,carcreditkingston.com,https://www.carcreditkingston.com,ON,Kingston
+vanherptvolvo.com,Van Herpt Volvo,https://www.vanherptvolvo.com,ON,Kingston
+victorylaneauto.ca,Victory Lane Auto,https://victorylaneauto.ca,ON,Kingston
+btownautostricity.ca,B Town Autos Tricity,https://btownautostricity.ca,ON,Kitchener
+crosbyvw.com,Crosby VW,https://www.crosbyvw.com,ON,Kitchener
+durninmotors.ca,Durnin Motors,https://www.durninmotors.ca,ON,Kitchener
+kitchenerhonda.com,Kitchener Honda,https://www.kitchenerhonda.com,ON,Kitchener
+wendellmotor.com,Wendell Motors,https://www.wendellmotor.com,ON,Kitchener
+5stardealer.ca,5 Star Dealers,http://www.5stardealer.ca,ON,London
+dundasautosales.ca,Dundas Auto Sales,https://dundasautosales.ca,ON,London
+finemotors.ca,Fine Motors of London,https://finemotors.ca,ON,London
+donvalleynorthlexus.com,Don Valley North Lexus,https://www.donvalleynorthlexus.com,ON,Markham
+longmansmarkhamkia.ca,Longman's Markham Kia,https://www.longmansmarkhamkia.ca,ON,Markham
+markhammazda.ca,Markham Mazda,https://markhammazda.ca,ON,Markham
+markhamsubaru.com,Markham Subaru,https://www.markhamsubaru.com,ON,Markham
+markvillecadillac.com,Markville Cadillac,https://www.markvillecadillac.com,ON,Markham
+markvillechevrolet.com,Markville Chevrolet  Buick  GMC,https://www.markvillechevrolet.com,ON,Markham
+markville.com,Markville Toyota,https://markville.com,ON,Markham
+mtmautohaus.com,MTM Autohaus,https://mtmautohaus.com,ON,Markham
+villagenissan.com,Village Nissan,https://www.villagenissan.com,ON,Markham
+jackfindlay.com,Jack Findlay Motors,https://www.jackfindlay.com,ON,Matheson
+bourgeoishyundai.com,Bourgeois Midland Hyundai,https://bourgeoishyundai.com,ON,Midland
+midlandhonda.com,Midland Honda,https://midlandhonda.com,ON,Midland
+gallingerford.com,Gallinger Ford Lincoln,https://www.gallingerford.com,ON,Milton
+huntchryslerfiat.ca,Hunt Chrysler Dodge,https://www.huntchryslerfiat.ca,ON,Milton
+jtdmotors.com,JTD Motors,https://www.jtdmotors.com,ON,Milton
+miltonchrysler.ca,Milton Chrysler Dodge Jeep,https://www.miltonchrysler.ca,ON,Milton
+wallacechev.com,Wallace Chevrolet,https://www.wallacechev.com,ON,Milton
+minden.subarudealer.ca,Minden Subaru,https://www.minden.subarudealer.ca,ON,Minden
+ridgewoodford.com,Ridgewood Ford,https://www.ridgewoodford.com,ON,Minden
+addisononeglinton.com,Addison Chevrolet Buick GMC,https://www.addisononeglinton.com,ON,Mississauga
+audimississauga.com,Audi Mississauga Mavis,https://www.audimississauga.com,ON,Mississauga
+pfaffbmw.com,BMW of Mississauga,https://www.pfaffbmw.com,ON,Mississauga
+cooksvilledodgechrysler.com,Cooksville Dodge Chrysler Jeep Ram,https://www.cooksvilledodgechrysler.com,ON,Mississauga
+erinmillsmazda.ca,Erin Mills Mazda,https://www.erinmillsmazda.ca,ON,Mississauga
+erinmillsmitsubishi.com,Erin Mills Mitsubishi,https://www.erinmillsmitsubishi.com,ON,Mississauga
+erinparktoyota.com,Erin Park Toyota,https://www.erinparktoyota.com,ON,Mississauga
+mississauga.mercedes-benz.ca,Mercedes-Benz Mississauga,https://mississauga.mercedes-benz.ca,ON,Mississauga
+mississaugahonda.com,Mississauga Honda,https://www.mississaugahonda.com,ON,Mississauga
+mississaugatoyota.com,Mississauga Toyota,https://www.mississaugatoyota.com,ON,Mississauga
+ontariochrysler.ca,Ontario Chrysler Jeep Dodge RAM,https://www.ontariochrysler.ca,ON,Mississauga
+samozain.ca,Samozain Autos,https://samozain.ca,ON,Mississauga
+signcars.ca,Signature Cars,https://www.signcars.ca,ON,Mississauga
+mississauga.subarudealer.ca,Subaru of Mississauga,https://www.mississauga.subarudealer.ca,ON,Mississauga
+teamchrysler.ca,Team Chrysler Jeep Dodge RAM,https://www.teamchrysler.ca,ON,Mississauga
+volvoofmississauga.com,Volvo of Mississauga,https://www.volvoofmississauga.com,ON,Mississauga
+whiteoakfordlincoln.ca,Whiteoak Ford Lincoln,https://www.whiteoakfordlincoln.ca,ON,Mississauga
+yourcar4cash.ca,Your Car 4 Cash,https://yourcar4cash.ca,ON,Mississauga
+boyernapanee.com,Peter Boyer Chevrolet,https://www.boyernapanee.com,ON,Napanee
+jerrypfeilchryslerdodgejeepram.com,Jerry Pfeil Chrysler Dodge Jeep Ram,https://www.jerrypfeilchryslerdodgejeepram.com,ON,New Hamburg
+drivenauto.ca,DRIVEN,https://www.drivenauto.ca,ON,Newmarket
+newmarkettoyota.ca,Newmarket Toyota,https://www.newmarkettoyota.ca,ON,Newmarket
+mazdaoftoronto.com,Mazda of Toronto,https://www.mazdaoftoronto.com,ON,North York
+porschecentrenorthtoronto.ca,Porsche Centre North Toronto,https://www.porschecentrenorthtoronto.ca,ON,North York
+aktivemotors.ca,Aktiv Motors,https://aktivemotors.ca,ON,Oakville
+audioakville.com,Audi Oakville,https://www.audioakville.com,ON,Oakville
+oakvillevolkswagen.com,Oakville Volkswagen,https://www.oakvillevolkswagen.com,ON,Oakville
+porschecentreoakville.com,Porsche Centre Oakville,https://www.porschecentreoakville.com,ON,Oakville
+orangevillehonda.com,Orangeville Honda,https://www.orangevillehonda.com,ON,Orangeville
+orangevilletoyota.ca,Orangeville Toyota,https://www.orangevilletoyota.ca,ON,Orangeville
+sunrisetoyotaorillia.ca,Sunrise Toyota,https://www.sunrisetoyotaorillia.ca,ON,Orillia
+orleanshonda.com,Orléans Honda,https://www.orleanshonda.com,ON,Orleans
+orleanskia.com,Orléans Kia,https://www.orleanskia.com,ON,Orleans
+orleanstoyota.ca,Orléans Toyota,https://www.orleanstoyota.ca,ON,Orleans
+switzermotors.ca,Switzer Motors Lmited,https://www.switzermotors.ca,ON,Orono
+bossauto.ca,Boss Auto,https://www.bossauto.ca,ON,Oshawa
+myersbarrhavensubaru.ca,Myers Barrhaven Subaru,https://www.myersbarrhavensubaru.ca,ON,Ottawa
+barrhavenvw.ca,Myers Barrhaven Volkswagen,https://www.barrhavenvw.ca,ON,Ottawa
+greymotors.com,Grey Motors Mazda,https://www.greymotors.com,ON,Owen Sound
+petawawakia.com,Petawawa Kia,https://www.petawawakia.com,ON,Petawawa
+portdoverkia.com,Port Dover KIA,https://www.portdoverkia.com,ON,Port Dover
+richmondhilltoyota.com,Richmond Hill Toyota,https://www.richmondhilltoyota.com,ON,Richmond Hill
+summitautobrokers.com,SummitAutoBrokers.com,https://summitautobrokers.com,ON,Richmond Hill
+kingscrosshyundai.ca,Kingscross Hyundai,https://www.kingscrosshyundai.ca,ON,Scarborough
+famousforfairness.ca,Mike Fair Chevrolet Buick GMC Cadillac,https://www.famousforfairness.ca,ON,Smiths Falls
+smithsfallsford.com,Smiths Falls Ford,https://www.smithsfallsford.com,ON,Smiths Falls
+smithsfallskia.com,Smiths Falls Kia,https://smithsfallskia.com,ON,Smiths Falls
+townandcountrychryslerdealer.com,Town & Country Chrysler,https://townandcountrychryslerdealer.com,ON,Smiths Falls
+dalewurfelchryslerdodgejeep.com,Dale Wurfel Chrysler Dodge Jeep,https://www.dalewurfelchryslerdodgejeep.com,ON,Strathroy
+larrymacdonaldchev.ca,Larry MacDonald Chevrolet Buick GMC,https://www.larrymacdonaldchev.ca,ON,Strathroy
+seabrookmotors.tripod.com,Seabrook Motors,https://seabrookmotors.tripod.com,ON,Thessalon
+northyorkchrysler.ca,CarHub North York Chrysler,https://www.northyorkchrysler.ca,ON,Thornhill
+sisleyhonda.com,Sisley for Honda,http://www.sisleyhonda.com,ON,Thornhill
+goremotorshonda.com,Gore Motors Honda,https://goremotorshonda.com,ON,Thunder Bay
+timberlandford.ca,Timberland Ford,https://www.timberlandford.ca,ON,Timmins
+timminshyundai.ca,Timmins Hyundai,https://www.timminshyundai.ca,ON,Timmins
+agincourtmazda.ca,Agincourt Mazda,http://agincourtmazda.ca,ON,Toronto
+arminauto.com,Armin Auto Sales,https://arminauto.com,ON,Toronto
+beaconmotors.com,Beacon Motors Limited,https://beaconmotors.com,ON,Toronto
+brimelltoyota.com,Brimell Toyota,https://www.brimelltoyota.com,ON,Toronto
+infinitidowntown.net,Downtown Lincoln/Downtown Ford,http://www.infinitidowntown.net,ON,Toronto
+fosterkia.com,Foster Kia,https://www.fosterkia.com,ON,Toronto
+gyrohyundai.com,Gyro Hyundai,https://www.gyrohyundai.com,ON,Toronto
+humberviewgm.com,Humberview Chevrolet Buick GMC,https://www.humberviewgm.com,ON,Toronto
+humberview.com,Humberview Trucks,https://humberview.com,ON,Toronto
+humberviewvw.com,Humberview Volkswagen,https://www.humberviewvw.com,ON,Toronto
+lucidmotors.com,Lucid Motors,https://www.lucidmotors.com,ON,Toronto
+nexcar.ca,Nexcar Auto Sales & Leasing,https://www.nexcar.ca,ON,Toronto
+queencompactcars.com,Queen Compact Cars,https://queencompactcars.com,ON,Toronto
+teslamotors.com,Tesla Motors,https://www.teslamotors.com,ON,Toronto
+toptenauto.ca,Top Ten Auto,https://toptenauto.ca,ON,Toronto
+toyotaonthepark.ca,Toyota Lexus on the Park,https://www.toyotaonthepark.ca,ON,Toronto
+volkswagendowntowntoronto.ca,Volkswagen Downtown Toronto,https://www.volkswagendowntowntoronto.ca,ON,Toronto
+heidisrv.com,Heidi's Superstore,https://www.heidisrv.com,ON,Township of Oro-Medonte
+guaysgarage.ca,Guay's Garage,https://www.guaysgarage.ca,ON,Val Gagne
+coventrynorthlandrover.com,Coventry North Land Rover,https://www.coventrynorthlandrover.com,ON,Vaughan
+derabrosauto.com,Dera Bros Auto Inc,https://derabrosauto.com,ON,Vaughan
+pfaffporsche.com,Pfaff Reserve and Pfaff Tuning,https://pfaffporsche.com,ON,Vaughan
+riverviewgm.ca,Riverview Automobile Ltd.,https://www.riverviewgm.ca,ON,Wallaceburg
+carimex.ca,Carimex,https://www.carimex.ca,ON,Waterloo
+frankgiesautosales.com,Frank Gies Auto Sales,http://www.frankgiesautosales.com,ON,Waterloo
+missionmotors.com,Mission Motors,https://www.missionmotors.com,ON,Wawa
+northernlightsford.com,Northern Lights Ford Sales and Quick Lane,https://www.northernlightsford.com,ON,Wawa
+transcanadachrysler.ca,Trans Canada Chrysler,https://www.transcanadachrysler.ca,ON,Wawa
+motorcity-mitsubishi.ca,Motorcity Mitsubishi,https://www.motorcity-mitsubishi.ca,ON,Whitby
+newtomedealership.com,New To Me,https://newtomedealership.com,ON,Whitby
+owascovw.ca,Owasco Volkswagen,https://www.owascovw.ca,ON,Whitby
+thecarshoppe.ca,The Car Shoppe,https://www.thecarshoppe.ca,ON,Whitby
+whitbysubaru.com,Whitby Subaru,https://www.whitbysubaru.com,ON,Whitby
+whitbytoyota.com,Whitby Toyota,https://www.whitbytoyota.com,ON,Whitby
+palmerymotors.com,Palmery Motors,https://www.palmerymotors.com,ON,Woodbridge
+rushbuscentres.ca,Rush Bus Centres – Woodstock,https://www.rushbuscentres.ca,ON,Woodstock
+401dixiehyundai.com,401 Dixie Hyundai,https://www.401dixiehyundai.com,ON,
+401dixieinfiniti.ca,401 Dixie Infiniti,https://401dixieinfiniti.ca,ON,
+401dixiekia.com,401 Dixie Kia,https://www.401dixiekia.com,ON,
+401dixiemazda.ca,401 Dixie Mazda,http://401dixiemazda.ca,ON,
+401dixienissan.ca,401 Dixie Nissan,https://401dixienissan.ca,ON,
+401dixievw.com,401 Dixie Volkswagen,https://www.401dixievw.com,ON,
+achillesmazda.ca,Achilles Mazda,https://www.achillesmazda.ca,ON,
+airportmazda.ca,Airport Mazda,https://www.airportmazda.ca,ON,
+alanoodauto.ca,Alanood Auto Inc.,https://www.alanoodauto.ca,ON,
+algomachrysler.com,Algoma Chrysler,https://www.algomachrysler.com,ON,
+alliancetowingottawa.com,Alliance Towing Ottawa,https://alliancetowingottawa.com,ON,
+arnpriorchrysler.ca,Arnprior Chrysler,https://www.arnpriorchrysler.ca,ON,
+arrowtruck.com,Arrow Truck Sales,https://www.arrowtruck.com,ON,
+mountforestchryslerdodge.com,Arthur Chysler Sales & Leasing,https://www.mountforestchryslerdodge.com,ON,
+ashiemotorsales.com,Ashie Motor Sales,https://www.ashiemotorsales.com,ON,
+audicentreoakville.com,Audi Centre Oakville,http://www.audicentreoakville.com,ON,
+audilondon.com,Audi London,https://audilondon.com,ON,
+audiottawa.ca,Audi Ottawa,http://audiottawa.ca,ON,
+azoresautogroup.com,Azores Auto Group,https://www.azoresautogroup.com,ON,
+bankstreetkia.com,Bank Street Kia,https://www.bankstreetkia.com,ON,
+barrhavenjeepdodgeram.com,Barrhaven Chrysler,https://www.barrhavenjeepdodgeram.com,ON,
+barrhavenmazda.com,Barrhaven Mazda,https://www.barrhavenmazda.com,ON,
+bayviewchev.com,Bayview Chevrolet,https://www.bayviewchev.com,ON,
+baywest.nissan.ca,Baywest Nissan,https://www.baywest.nissan.ca,ON,
+baywesttoyota.com,Baywest Toyota,https://www.baywesttoyota.com,ON,
+blackstockford.com,Blackstock Ford Lincoln,https://www.blackstockford.com,ON,
+bmwgrandriver.com,BMW Grand River,https://www.bmwgrandriver.com,ON,
+boltonhyundai.com,Bolton Hyundai,https://www.boltonhyundai.com,ON,
+boltonnissan.ca,Bolton Nissan,https://www.boltonnissan.ca,ON,
+boyerfordlincoln.com,Boyer Ford Lincoln Bobcaygeon,https://www.boyerfordlincoln.com,ON,
+bramptonmitsubishi.ca,Brampton Mitsubishi,https://www.bramptonmitsubishi.ca,ON,
+brockvillehonda.com,Brockville Honda,https://www.brockvillehonda.com,ON,
+bequip.ca,Brownlee Equipment,https://www.bequip.ca,ON,
+buddschev.com,Budd's Chev,https://www.buddschev.com,ON,
+buddsmazda.com,Budd's Mazada,https://www.buddsmazda.com,ON,
+caledonmitsubishi.com,Caledon Mitsubishi,https://www.caledonmitsubishi.com,ON,
+camcoacura.com,Camco Acura,https://www.camcoacura.com,ON,
+campoutrv.com,Camp-Out RV,https://www.campoutrv.com,ON,
+campbellford.com,Campbell Ford,https://www.campbellford.com,ON,
+capitaldodge.ca,Capital Dodge Chrysler Jeep,https://capitaldodge.ca,ON,
+carcanada.com,Car Canada,https://www.carcanada.com,ON,
+carletonford.com,Carleton Place Ford,https://www.carletonford.com,ON,
+carsmart.biz,Cars Mart,http://carsmart.biz,ON,
+carsunlimitedniagara.ca,Cars Unlimited,https://www.carsunlimitedniagara.ca,ON,
+claringtonhyundai.com,Clarington Hyundai,https://www.claringtonhyundai.com,ON,
+coliseumauto.ca,Coliseum Auto Sales,https://www.coliseumauto.ca,ON,
+collingwoodhyundai.com,Collingwood Hyundai,https://www.collingwoodhyundai.com,ON,
+collingwoodnissan.net,Collingwood Nissan,https://collingwoodnissan.net,ON,
+collingwoodtoyota.ca,Collingwood Toyota,https://www.collingwoodtoyota.ca,ON,
+daleomotors.ca,Daleo Motors,http://www.daleomotors.ca,ON,
+dannyandsons.com,Danny & Sons Auto Sales,https://www.dannyandsons.com,ON,
+degrootehill.ca,DeGroote Hill Chevrolet Buick GMC,https://www.degrootehill.ca,ON,
+deluxautomobiles.com,Deluxe Automobiles,https://www.deluxautomobiles.com,ON,
+searleschev.com,Dennis Searles Chevrolet,https://www.searleschev.com,ON,
+diamondtrailersales.ca,Diamond Trailer Sales,https://www.diamondtrailersales.ca,ON,
+directnissan.ca,Direct Dissan,https://directnissan.ca,ON,
+dixieford.com,Dixie Ford,https://dixieford.com,ON,
+dixiemitsubishi.ca,Dixie Mitsubishi,http://dixiemitsubishi.ca,ON,
+dixietoyota.com,Dixie Toyota,https://www.dixietoyota.com,ON,
+donvalleynorthhyundai.com,Don Valley North Hyundai,https://www.donvalleynorthhyundai.com,ON,
+downtownmotorproducts.ca,Downtown Motor Products,https://downtownmotorproducts.ca,ON,
+drive-star.com,Drive Star,https://www.drive-star.com,ON,
+eagleautomall.ca,Eagle Auto Mall,https://eagleautomall.ca,ON,
+eastsidegm.ca,Eastside Chevrolet Buick GMC,https://www.eastsidegm.ca,ON,
+envoyauto.com,Envoy Auto Sales,https://www.envoyauto.com,ON,
+erindodge.com,Erin Dodge Chrysler Jeep,https://www.erindodge.com,ON,
+erinparklexus.com,Erin Park Lexus,https://www.erinparklexus.com,ON,
+etobicokefinecars.com,Etobicoke Fine Cars,https://www.etobicokefinecars.com,ON,
+expresswayford.com,Expressway Ford,https://expresswayford.com,ON,
+finchusedcars.com,Finch Used Cars,https://www.finchusedcars.com,ON,
+firstmotors.ca,First Motors,https://www.firstmotors.ca,ON,
+fitzgeraldmotors.com,Fitzgerald Motors Inc.,https://www.fitzgeraldmotors.com,ON,
+fixauto.com,Fix Auto Cambridge,https://fixauto.com,ON,
+forbesgm.com,Forbes Motors,https://www.forbesgm.com,ON,
+forbestoyota.com,Forbes Waterloo Toyota,https://www.forbestoyota.com,ON,
+goldfleet.com,Gold Fleet Subaru,https://www.goldfleet.com,ON,
+gorruds.com,Gorrud's Auto,https://www.gorruds.com,ON,
+goudymotors.ca,Goudy Motors,https://www.goudymotors.ca,ON,
+halwrightchevroletcadillacgm.com,Hal Wright Chevrolet Cadillac GMC,https://www.halwrightchevroletcadillacgm.com,ON,
+haldimandmotors.com,Haldimand Motors,https://www.haldimandmotors.com,ON,
+hamiltonvolvo.com,Hamilton Volvo,https://www.hamiltonvolvo.com,ON,
+hdocars.ca,HDO Cars,https://www.hdocars.ca,ON,
+heaslipford.com,Heaslip Ford,http://www.heaslipford.com,ON,
+highlandford.com,Highland Ford,https://www.highlandford.com,ON,
+hinoottawa.com,Hino Ottawa,http://www.hinoottawa.com,ON,
+hutchauto.com,Hutchinson Family Automotive,http://hutchauto.com,ON,
+hyundaiofmuskoka.com,Hyundai of Muskoka,https://www.hyundaiofmuskoka.com,ON,
+idealhonda.com,Ideal Honda,https://www.idealhonda.com,ON,
+jaguarlakeridge.ca,Jaguar Land Rover Lakeridge,https://www.jaguarlakeridge.ca,ON,
+jimperrymotors.com,Jim Perry Motors,http://www.jimperrymotors.com,ON,
+johnbear.com,John Bear,http://www.johnbear.com,ON,
+autosource.ca,John Dewar's Autosource,https://www.autosource.ca,ON,
+kanatahonda.com,Kanata Honda,https://www.kanatahonda.com,ON,
+kanatamazda.com,Kanata Mazda,https://www.kanatamazda.com,ON,
+kanatatoyota.com,Kanata Toyota,https://www.kanatatoyota.com,ON,
+kwtoronto.com,Kenworth Truck Centre,https://www.kwtoronto.com,ON,
+kiaofhamilton.com,Kia of Hamilton,https://www.kiaofhamilton.com,ON,
+kitchenerkia.com,Kitchener Kia,https://www.kitchenerkia.com,ON,
+kwmitsubishi.com,Kitchener Mitsubishi,https://kwmitsubishi.com,ON,
+kitchenernissan.com,Kitchener Nissan,https://www.kitchenernissan.com,ON,
+lakeheadmotors.ca,Lakehead Motors,https://www.lakeheadmotors.ca,ON,
+lakeshoremotorsltd.com,Lakeshore Motors Ltd.,https://www.lakeshoremotorsltd.com,ON,
+lawsonmotors.com,Lawson Motors Ltd.,https://www.lawsonmotors.com,ON,
+lecoursmotorsales.ca,Lecours Motor Sales,https://www.lecoursmotorsales.ca,ON,
+lexusofoakville.ca,Lexus of Oakville,https://www.lexusofoakville.ca,ON,
+loganmotors.ca,Logan Motors Used Car Sales,https://www.loganmotors.ca,ON,
+londonhonda.com,London Honda,https://londonhonda.com,ON,
+loolooauto.ca,Looloo Auto Sales,https://www.loolooauto.ca,ON,
+lowpriceautosales.ca,Low Price Auto Sales,https://www.lowpriceautosales.ca,ON,
+macmastergm.com,MacMaster Buick GMC,https://www.macmastergm.com,ON,
+macrotechbiz.com,Macro Truck Sales,https://macrotechbiz.com,ON,
+manitoulinchrysler.com,Manitoulin Chrysler Limited,https://www.manitoulinchrysler.com,ON,
+mardenmotors.com,Marden Motors,https://www.mardenmotors.com,ON,
+marinosfinecars.com,Marino’s Subaru,https://www.marinosfinecars.com,ON,
+automarketservice.ca,Mark Wilson's Better Used Cars,https://www.automarketservice.ca,ON,
+markhaminfiniti.com,Markham Infiniti,https://www.markhaminfiniti.com,ON,
+mazdaofhamilton.com,Mazda of Hamilton,https://www.mazdaofhamilton.com,ON,
+mcquarriemotorproducts.ca,McQuarrie Motor Products,https://www.mcquarriemotorproducts.ca,ON,
+meadowvaleford.com,Meadowvale Ford,https://meadowvaleford.com,ON,
+meadowvalehonda.ca,Meadowvale Honda,https://www.meadowvalehonda.ca,ON,
+meadowvaletoyota.com,Meadowvale Toyota,https://www.meadowvaletoyota.com,ON,
+mercedesbenzburlington.ca,Mercedes-Benz Burlington,https://www.mercedesbenzburlington.ca,ON,
+london.mercedes-benz.ca,Mercedes-Benz London,http://london.mercedes-benz.ca,ON,
+midtownhonda.com,Midtown Honda,https://www.midtownhonda.com,ON,
+miedemasmotorsales.com,Miedemas Auto Sales,https://miedemasmotorsales.com,ON,
+mikeyarekdodge.ca,Mike Yarek Dodge Chystler Limited,https://www.mikeyarekdodge.ca,ON,
+millsbuickgmc.com,Mills Motors Ltd.,https://www.millsbuickgmc.com,ON,
+miltonhyundai.com,Milton Hyundai,https://www.miltonhyundai.com,ON,
+miltonkia.com,Milton Kia,https://www.miltonkia.com,ON,
+miltonnissan.ca,Milton Nissan,https://www.miltonnissan.ca,ON,
+miltontoyota.com,Milton Toyota,https://www.miltontoyota.com,ON,
+mymississaugachrysler.com,Mississauga Chrysler,https://www.mymississaugachrysler.com,ON,
+mississaugahyundai.com,Mississauga Hyundai,https://www.mississaugahyundai.com,ON,
+mississaugakia.com,Mississauga Kia,https://www.mississaugakia.com,ON,
+mountainmitsubishi.com,Mitsubishi,http://www.mountainmitsubishi.com,ON,
+montgomeryfordsales.com,Montgomery Ford Lucknow,https://www.montgomeryfordsales.com,ON,
+moodysmotors.ca,Moody's Motors,https://moodysmotors.ca,ON,
+motionmazda.ca,Motion Mazda,https://www.motionmazda.ca,ON,
+mrautomotives.net,MR Automotives,http://www.mrautomotives.net,ON,
+mrautomotives.com,Mr. Automotives,https://mrautomotives.com,ON,
+mtcauto.ca,MTC Auto Sales,https://www.mtcauto.ca,ON,
+myersbarrhaventoyota.ca,Myers Barrhaven Toyota,https://www.myersbarrhaventoyota.ca,ON,
+myerskanatagm.ca,Myers Kanata Chevrolet Buick GMC,https://www.myerskanatagm.ca,ON,
+myerskanatahyundai.com,Myers Kanata Hyundai,https://www.myerskanatahyundai.com,ON,
+myersvw.ca,Myers Volkswagen,https://www.myersvw.ca,ON,
+npplatinumauto.ca,N & P Platinum Auto Sales,https://www.npplatinumauto.ca,ON,
+newroadsmazda.com,NewRoads Mazda,https://www.newroadsmazda.com,ON,
+northernhonda.com,Northern Honda,https://www.northernhonda.com,ON,
+northsidemazda.com,Northside Mazda,https://www.northsidemazda.com,ON,
+marynurse.com,Nurse Chevrolet Cadillac,https://www.marynurse.com,ON,
+oakvillechryslerdodgejeepram.ca,Oakville Chrysler Dodge Jeep Ram,https://www.oakvillechryslerdodgejeepram.ca,ON,
+oakville.infiniti.ca,Oakville Infiniti,http://oakville.infiniti.ca,ON,
+ontariogreenlightmotors.com,Ontario Greenlight Motors,http://www.ontariogreenlightmotors.com,ON,
+orangevillechrysler.com,Orangeville Chrysler,https://orangevillechrysler.com,ON,
+orangevillehyundai.com,Orangeville Hyundai,https://www.orangevillehyundai.com,ON,
+orangevillenissan.ca,Orangeville Nissan,http://www.orangevillenissan.ca,ON,
+orangevillevw.ca,Orangeville Volkswagen,https://www.orangevillevw.ca,ON,
+orangevillekia.ca,Orangville Kia,https://www.orangevillekia.ca,ON,
+orleansdodge.ca,Orleans Dodge Chrysler Jeep,https://www.orleansdodge.ca,ON,
+ottawahonda.com,Ottawa Honda,https://www.ottawahonda.com,ON,
+owensoundhyundai.com,Owen Sound Hyundai,https://www.owensoundhyundai.com,ON,
+paycanmotors.ca,Paycan Used Auto,https://www.paycanmotors.ca,ON,
+peachwoodmotors.com,Peachwood Motors,https://www.peachwoodmotors.com,ON,
+peninsulaford.com,Peninsula Ford,https://www.peninsulaford.com,ON,
+performancehyundaibrampton.com,Performance Hyundai Brampton,https://www.performancehyundaibrampton.com,ON,
+primeautoltd.ca,Prime Auto,https://www.primeautoltd.ca,ON,
+queenstonchev.com,Queenston Chevrolet Buick GMC,https://www.queenstonchev.com,ON,
+queenswayhyundai.com,Queensway Hyundai Parts & Service,https://www.queenswayhyundai.com,ON,
+reidbros.ca,Reid Bros Cadillac Buick GMC Chevy Trucks,https://www.reidbros.ca,ON,
+renfrewchrysler.ca,Renfrew Chrysler,https://www.renfrewchrysler.ca,ON,
+richmondmotorsports.ca,Richmond Motorsports,https://www.richmondmotorsports.ca,ON,
+riversideofprescott.com,Riverside Buick GMC,https://www.riversideofprescott.com,ON,
+riversiderv.ca,Riverside R V,https://www.riversiderv.ca,ON,
+rogersmotors.ca,Rogers Motors,https://rogersmotors.ca,ON,
+royalchev.com,Royal Chevrolet Cadillac,https://www.royalchev.com,ON,
+royaltyautohaus.ca,Royalty Autohaus,https://www.royaltyautohaus.ca,ON,
+rpmspowersports.ca,RPM Powersports,https://www.rpmspowersports.ca,ON,
+samscarsales.ca,Sam's Car Sales,https://www.samscarsales.ca,ON,
+sanautohub.com,San Autohub,https://www.sanautohub.com,ON,
+scarboroughtoyota.ca,Scarborough Toyota Scion,https://www.scarboroughtoyota.ca,ON,
+schlueterhyundai.ca,Schlueter Hyundai,http://www.schlueterhyundai.ca,ON,
+drummondmotors.ca,Scott Drummond Chevrolet Buick GMC,https://drummondmotors.ca,ON,
+seawaygm.com,Seaway Chevrolet Cadillac,https://www.seawaygm.com,ON,
+simcoehonda.com,Simcoe Honda,https://www.simcoehonda.com,ON,
+simcoevw.ca,Simcoe VW,https://www.simcoevw.ca,ON,
+farmingblue.com,Smiths Farm Equipment - Jasper - Limited,https://farmingblue.com,ON,
+southwestimports.ca,Southwest Imports,https://www.southwestimports.ca,ON,
+spadonimotors.ca,Spadoni Chevrolet Buick GMC,https://www.spadonimotors.ca,ON,
+starkautosales.com,Stark Auto Sales,https://starkautosales.com,ON,
+stormyscarsales.ca,Stormy's Car Sales Limited,https://www.stormyscarsales.ca,ON,
+stouffvilletoyota.com,Stouffville Toyota,https://www.stouffvilletoyota.com,ON,
+stratfordhyundai.com,Stratford Hyundai,https://www.stratfordhyundai.com,ON,
+streetsvillehyundai.com,Streetsville Hyundai,https://www.streetsvillehyundai.com,ON,
+sunsetcountryford.com,Sunset Country Ford,https://www.sunsetcountryford.com,ON,
+superiorchrysler.com,Superior Chrysler Dodge Jeep,https://www.superiorchrysler.com,ON,
+superiornissan.ca,Superior Nissan,https://www.superiornissan.ca,ON,
+surgenorhyundai.com,Surgenor Hyundai Service,https://www.surgenorhyundai.com,ON,
+snlease.com,Surgenor National Leasing,https://www.snlease.com,ON,
+teamhonda.ca,Team Honda Powerhouse of Milton,https://www.teamhonda.ca,ON,
+suzukiofkw.com,Tesla,http://www.suzukiofkw.com,ON,
+thecarclub.ca,The Car Club,https://thecarclub.ca,ON,
+trilliumautogroup.com,The Trillium Auto Group,https://www.trilliumautogroup.com,ON,
+thornhillhyundai.com,Thornhill Hyundai,https://www.thornhillhyundai.com,ON,
+topautosales.wordpress.com,Top Auto Sales,https://topautosales.wordpress.com,ON,
+toppicksauto.com,Top Picks Auto Sales,https://www.toppicksauto.com,ON,
+torontohyundai.com,Toronto Hyundai,https://www.torontohyundai.com,ON,
+urbanford.ca,Urban Ford,http://www.urbanford.ca,ON,
+valalbert.ca,Val Albert Motors,https://www.valalbert.ca,ON,
+victoriastar.mercedes-benz.ca,Victoria Star Motors,https://www.victoriastar.mercedes-benz.ca,ON,
+3bayautosales.ca,Wally's 3Bay Auto Sales,https://www.3bayautosales.ca,ON,
+kiawaterloo.com,Waterloo Kia,https://www.kiawaterloo.com,ON,
+waynesautoworld.ca,Wayne's Auto World,http://waynesautoworld.ca,ON,
+westonmotors.ca,Weston Motors,https://www.westonmotors.ca,ON,
+whitbymazda.com,Whitby Mazda,https://www.whitbymazda.com,ON,
+whitbyoshawahonda.com,Whitby Oshawa Honda,https://www.whitbyoshawahonda.com,ON,
+williammotor.ca,William Motor Co.,http://www.williammotor.ca,ON,
+winegardford.com,Winegard Ford / Lincoln,https://www.winegardford.com,ON,
+woodbinenissan.com,Woodbine Nissan,https://www.woodbinenissan.com,ON,
+woodchesternissan.ca,Woodchester Nissan,https://www.woodchesternissan.ca,ON,
+worldcarshyundai.ca,World Cars Hyundai,http://www.worldcarshyundai.ca,ON,
+yorkautosales.ca,York Auto Sales,https://www.yorkautosales.ca,ON,
+yorkdaledufferinmazda.ca,Yorkdale-Dufferin Mazda,https://www.yorkdaledufferinmazda.ca,ON,
