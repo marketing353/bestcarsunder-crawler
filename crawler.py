@@ -39,15 +39,23 @@ TIMEOUT = httpx.Timeout(20.0, connect=10.0)
 SOLD_AFTER_MISSED_RUNS = 2
 
 VIN_RE = re.compile(r"\b([A-HJ-NPR-Z0-9]{17})\b")
-# URL hints that a sitemap entry is a vehicle detail page (VDP)
+# A sitemap entry is treated as a USED vehicle detail page (VDP) when its path mentions
+# used inventory AND looks like one specific car (a year, an id number or a VIN).
 VDP_HINTS = re.compile(
-    r"(/inventory/|/vehicle|/vdp|/used/|/occasion|/usag|/pre-owned|/preowned|/certified|"
-    r"/details?/|/car/|/auto/|[A-HJ-NPR-Z0-9]{17})",
-    re.I,
-)
-NOT_VDP = re.compile(r"(/blog|/news|/careers|/service|/parts|/finance|/about|/contact|\.pdf$|\.jpg$|\.png$)", re.I)
+    r"(used|pre-?owned|occasion|usag|certified|certifie|inventory|inventaire|vehicle|vehicule|vdp|/cars?/|/auto/)", re.I)
+CAR_ID = re.compile(r"((19[89]\d|20[0-3]\d)|id-?\d{4,}|/\d{5,}|[A-HJ-NPR-Z0-9]{17})", re.I)
+NEW_CAR = re.compile(r"(new-inventory|new-catalog|/new/|/new-|/neuf|vehicules-neufs|inventaire-neuf|special-offers|/offers?/)", re.I)
+NOT_VDP = re.compile(r"(/blog|/news|/nouvelles|/careers|/service|/parts|/pieces|/finance|/financing|/about|/contact|/form|"
+                     r"/formulaire|\.pdf$|\.jpe?g$|\.png$)", re.I)
+
+
+def is_used_vdp(url: str) -> bool:
+    path = urlparse(url).path
+    return bool(VDP_HINTS.search(path) and CAR_ID.search(path) and not NEW_CAR.search(path) and not NOT_VDP.search(path))
+
 
 PLATFORM_SIGNS = {
+    "sm360": ["sm360"],
     "d2c_media": ["d2cmedia", "d2c-media"],
     "edealer": ["edealer"],
     "dealer_com": ["dealer.com", "ddc-", "dealerdotcom"],
@@ -192,17 +200,21 @@ def extract_vehicle(html: str, url: str) -> dict | None:
         image = image[0] if image else None
     if isinstance(image, dict):
         image = image.get("url")
+    def txt(x):
+        x = _name(x) if isinstance(x, (dict, list)) else x
+        return str(x).strip()[:200] if x not in (None, "") else None
+
     v = {
         "vin": str(vin).upper(),
         "url": url,
-        "title": d.get("name"),
+        "title": txt(d.get("name")),
         "year": int(year) if year and 1950 < year < 2100 else None,
-        "make": _name(d.get("brand") or d.get("manufacturer")),
-        "model": _name(d.get("model")),
-        "trim": d.get("vehicleConfiguration") or d.get("trim"),
-        "body": d.get("bodyType"),
+        "make": txt(d.get("brand") or d.get("manufacturer")),
+        "model": txt(d.get("model")),
+        "trim": txt(d.get("vehicleConfiguration") or d.get("trim")),
+        "body": txt(d.get("bodyType")),
         "price": price,
-        "currency": currency,
+        "currency": txt(currency) or "CAD",
         "km": int(km) if km is not None else None,
         "image": urljoin(url, image) if isinstance(image, str) else None,
     }
@@ -301,7 +313,10 @@ async def crawl_dealer(client: httpx.AsyncClient, con: sqlite3.Connection, deale
     status = "ok"
     try:
         home = await site.get(dealer.website)
-        platform = detect_platform(home.text) if home is not None and home.status_code == 200 else "unreachable"
+        if home is not None and home.status_code == 200:
+            platform = detect_platform(home.text)
+        else:
+            platform = f"unreachable:{home.status_code if home is not None else 'timeout'}"
         await site.load_robots()
 
         # 1. collect vehicle page URLs from sitemaps
@@ -317,7 +332,7 @@ async def crawl_dealer(client: httpx.AsyncClient, con: sqlite3.Connection, deale
             children, urls = parse_sitemap(xml)
             # prefer inventory-looking child sitemaps first
             queue = sorted(set(queue + children) - done, key=lambda u: 0 if re.search(r"inventor|vehic|used|occasion|vdp", u, re.I) else 1)
-            pages += [(u, lm) for u, lm in urls if VDP_HINTS.search(u) and not NOT_VDP.search(u)]
+            pages += [(u, lm) for u, lm in urls if is_used_vdp(u)]
         pages = list(dict.fromkeys(pages))
         if not pages:
             status = "no_vehicle_sitemap"
