@@ -36,7 +36,7 @@ jobs:
 
       - name: Crawl dealers
         env:
-          CRAWLER_UA: ${{ vars.CRAWLER_UA || 'BestCarsUnderBot/0.1 (+https://bestcarsunder.ca/bot)' }}
+          CRAWLER_UA: ${{ vars.CRAWLER_UA || 'BestCarsForSaleBot/0.1 (+https://bestcarsforsale.ca/bot)' }}
         run: python crawler.py
 
       - name: Save database
