@@ -22,3 +22,6 @@ Nightly crawler that reads Canadian dealer websites and stores their used-car li
 - No proxies, no CAPTCHA solving, no marketplace sites (AutoTrader.ca, CarGurus, Kijiji).
 - Honour dealer opt-out requests within 24 hours: delete the row from `dealers.csv`.
 - Link every listing back to the dealer's own page.
+
+## Data sources
+The Ontario dealer list in `dealers.csv` comes from OpenStreetMap (shops tagged `shop=car` with a website). Map data © OpenStreetMap contributors, available under the Open Database License (ODbL): https://www.openstreetmap.org/copyright
