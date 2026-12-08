@@ -16,26 +16,32 @@ jobs:
   crawl:
     runs-on: ubuntu-latest
     timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]   # 4 parallel crawlers, each takes a quarter of the dealers
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
           cache: pip
-
       - run: pip install -r requirements.txt
 
-      # The database lives in the Actions cache, not in this public repo.
+      # Each shard keeps its own database in the Actions cache (not in this public repo).
       - name: Restore database
         uses: actions/cache/restore@v4
         with:
-          path: data
-          key: listings-db-v2-${{ github.run_id }}
-          restore-keys: listings-db-v2-
+          path: data/shard-${{ matrix.shard }}
+          key: listings-db-v3-shard${{ matrix.shard }}-${{ github.run_id }}
+          restore-keys: listings-db-v3-shard${{ matrix.shard }}-
 
       - name: Crawl dealers
         env:
+          SHARD: ${{ matrix.shard }}
+          SHARDS: 4
+          DB_PATH: data/shard-${{ matrix.shard }}/listings.sqlite
+          RUN_BUDGET_MIN: 260
           CRAWLER_UA: ${{ vars.CRAWLER_UA || 'BestCarsForSaleBot/0.1 (+https://bestcarsforsale.ca/bot)' }}
         run: python crawler.py
 
@@ -43,5 +49,43 @@ jobs:
         if: always()
         uses: actions/cache/save@v4
         with:
-          path: data
-          key: listings-db-v2-${{ github.run_id }}
+          path: data/shard-${{ matrix.shard }}
+          key: listings-db-v3-shard${{ matrix.shard }}-${{ github.run_id }}
+
+  summary:
+    needs: crawl
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Restore shard 0
+        uses: actions/cache/restore@v4
+        with:
+          path: data/shard-0
+          key: listings-db-v3-shard0-${{ github.run_id }}
+          restore-keys: listings-db-v3-shard0-
+      - name: Restore shard 1
+        uses: actions/cache/restore@v4
+        with:
+          path: data/shard-1
+          key: listings-db-v3-shard1-${{ github.run_id }}
+          restore-keys: listings-db-v3-shard1-
+      - name: Restore shard 2
+        uses: actions/cache/restore@v4
+        with:
+          path: data/shard-2
+          key: listings-db-v3-shard2-${{ github.run_id }}
+          restore-keys: listings-db-v3-shard2-
+      - name: Restore shard 3
+        uses: actions/cache/restore@v4
+        with:
+          path: data/shard-3
+          key: listings-db-v3-shard3-${{ github.run_id }}
+          restore-keys: listings-db-v3-shard3-
+      - name: Merge and summarise
+        run: python merge.py
