@@ -58,3 +58,18 @@ def main():
     print("ALL TESTS PASSED")
 
 main()
+
+# --- URL matching and odd field types (sm360-style sites)
+assert crawler.is_used_vdp("https://www.boltontoyota.ca/en/used-inventory/gmc/sierra-2500hd/2024-gmc-sierra-2500hd-id38853355")
+assert not crawler.is_used_vdp("https://www.bramgatevw.ca/en/new-inventory/volkswagen/jetta/2027-volkswagen-jetta-id39298220")
+assert not crawler.is_used_vdp("https://www.boltontoyota.ca/en/used-inventory")
+assert not crawler.is_used_vdp("https://www.boltontoyota.ca/en/news/view/toyota-certified-pre-owned/62893")
+assert not crawler.is_used_vdp("https://www.boltontoyota.ca/en/new-catalog/toyota/2026-toyota-corolla-le-id31737")
+html = """<script type="application/ld+json">{"@context":"https://schema.org","@type":"Car","brand":{"@type":"Brand","name":"GMC"},
+"model":["Sierra 2500HD"],"vehicleConfiguration":{"name":"Denali"},"bodyType":["Pickup"],"modelDate":"2024",
+"mileageFromOdometer":{"@type":"QuantitativeValue","unitCode":"KMT","value":"21097"},
+"offers":{"@type":"Offer","price":"79988","priceCurrency":"CAD"},"vehicleIdentificationNumber":"1GT19REY5RF349999"}</script>"""
+v = crawler.extract_vehicle(html, "https://x.ca/en/used-inventory/gmc/sierra/2024-gmc-sierra-id1")
+assert v["make"] == "GMC" and v["model"] == "Sierra 2500HD" and v["trim"] == "Denali" and v["body"] == "Pickup", v
+assert v["price"] == 79988 and v["km"] == 21097 and v["year"] == 2024 and crawler.valid_listing(v), v
+print("URL + FIELD TESTS PASSED")
