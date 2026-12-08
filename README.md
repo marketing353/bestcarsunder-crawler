@@ -1,4 +1,4 @@
-# BestCarsUnder.ca dealer crawler (Canada)
+# BestCarsForSale.ca dealer crawler (Canada)
 
 Nightly crawler that reads Canadian dealer websites and stores their used-car listings in SQLite.
 
@@ -18,7 +18,7 @@ Nightly crawler that reads Canadian dealer websites and stores their used-car li
 `PER_SITE_DELAY` (default 1.5 s between requests to one site) · `MAX_SITES_PARALLEL` (20 dealers at once) · `MAX_PAGES_PER_DEALER` (400 per run) · `CRAWLER_UA`.
 
 ## Rules
-- Obeys robots.txt and identifies itself; one request at a time per dealer site.
+- Obeys robots.txt and identifies itself as `BestCarsForSaleBot` (contact page: https://bestcarsforsale.ca/bot); one request at a time per dealer site.
 - No proxies, no CAPTCHA solving, no marketplace sites (AutoTrader.ca, CarGurus, Kijiji).
 - Honour dealer opt-out requests within 24 hours: delete the row from `dealers.csv`.
 - Link every listing back to the dealer's own page.

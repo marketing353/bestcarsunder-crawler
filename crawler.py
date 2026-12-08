@@ -1,4 +1,4 @@
-"""BestCarsUnder.ca dealer inventory crawler (Canadian dealers only).
+"""BestCarsForSale.ca dealer inventory crawler (Canadian dealers only).
 
 Reads dealers.csv, finds each dealer's vehicle pages through robots.txt and
 sitemaps, extracts schema.org Car/Vehicle data (JSON-LD) from each vehicle page,
@@ -27,7 +27,7 @@ import httpx
 from selectolax.lexbor import LexborHTMLParser as HTMLParser
 
 USER_AGENT = os.getenv(
-    "CRAWLER_UA", "BestCarsUnderBot/0.1 (+https://bestcarsunder.ca/bot)"
+    "CRAWLER_UA", "BestCarsForSaleBot/0.1 (+https://bestcarsforsale.ca/bot)"
 )
 DB_PATH = os.getenv("DB_PATH", "data/listings.sqlite")
 DEALERS_CSV = os.getenv("DEALERS_CSV", "dealers.csv")
