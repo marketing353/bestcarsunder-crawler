@@ -550,12 +550,40 @@ def load_dealers(path: str) -> list[Dealer]:
     return out
 
 
+OPTOUTS_URL = os.getenv("OPTOUTS_URL", "https://bestcarsforsale.ca/api/internal/optouts")
+
+
+def load_optouts() -> set[str]:
+    """Dealers who opted out on the site (dealer_id or domain, one per line). Needs INTERNAL_TOKEN; empty without it."""
+    token = os.getenv("INTERNAL_TOKEN", "")
+    if not token:
+        return set()
+    try:
+        r = httpx.get(OPTOUTS_URL, headers={"Authorization": f"Bearer {token}", "User-Agent": USER_AGENT}, timeout=20)
+        r.raise_for_status()
+    except httpx.HTTPError as e:
+        print(f"warning: could not read opt-outs from the site ({e}); dealers.csv is still honoured", flush=True)
+        return set()
+    return {line.strip().lower() for line in r.text.splitlines() if line.strip()}
+
+
+def drop_optouts(dealers: list[Dealer], optouts: set[str]) -> list[Dealer]:
+    keep = []
+    for d in dealers:
+        domain = urlparse(d.website).netloc.lower().removeprefix("www.")
+        if d.dealer_id.lower() in optouts or domain in optouts:
+            print(f"skip (opted out on the site): {d.dealer_id}", flush=True)
+            continue
+        keep.append(d)
+    return keep
+
+
 def shard_of(dealer_id: str, shards: int) -> int:
     return int(hashlib.md5(dealer_id.encode()).hexdigest(), 16) % shards
 
 
 async def main() -> int:
-    dealers = load_dealers(DEALERS_CSV)
+    dealers = drop_optouts(load_dealers(DEALERS_CSV), load_optouts())
     shards, shard = int(os.getenv("SHARDS", "1")), int(os.getenv("SHARD", "0"))
     dealers = [d for d in dealers if shard_of(d.dealer_id, shards) == shard]
     if not dealers:

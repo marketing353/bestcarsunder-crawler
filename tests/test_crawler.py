@@ -110,3 +110,8 @@ row = con2.execute("SELECT last_status FROM dealers WHERE dealer_id='blocked.tes
 assert row[0] == "blocked:403" and st["blocked"] == 1, row
 assert len({crawler.shard_of(f"d{i}", 4) for i in range(40)}) == 4
 print("ROBUSTNESS TESTS PASSED")
+ds = [crawler.Dealer("a.ca", "A", "https://www.a.ca", "ON", ""), crawler.Dealer("b.ca", "B", "https://b.ca", "ON", ""),
+      crawler.Dealer("c.ca", "C", "https://www.c-motors.ca", "ON", "")]
+assert [d.dealer_id for d in crawler.drop_optouts(ds, {"a.ca", "c-motors.ca"})] == ["b.ca"]
+assert crawler.load_optouts() == set() or os.getenv("INTERNAL_TOKEN")  # no token: nothing fetched
+print("OPT-OUT TESTS PASSED")

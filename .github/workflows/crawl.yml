@@ -43,6 +43,8 @@ jobs:
           DB_PATH: data/shard-${{ matrix.shard }}/listings.sqlite
           RUN_BUDGET_MIN: 260
           CRAWLER_UA: ${{ vars.CRAWLER_UA || 'BestCarsForSaleBot/0.1 (+https://bestcarsforsale.ca/bot)' }}
+          # Skip dealers who opted out on the site (optional; without it only dealers.csv is used).
+          INTERNAL_TOKEN: ${{ secrets.SITE_INTERNAL_TOKEN }}
         run: python crawler.py
 
       - name: Save database
@@ -56,6 +58,9 @@ jobs:
     needs: crawl
     if: always()
     runs-on: ubuntu-latest
+    env:
+      # Publishing runs only once these secrets exist (see "Publish to BestCarsForSale.ca" below).
+      CAN_PUBLISH: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.SITE_REPO_TOKEN != '' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -89,3 +94,25 @@ jobs:
           restore-keys: listings-db-v3-shard3-
       - name: Merge and summarise
         run: python merge.py
+
+      # Nightly: load tonight's merged data/all.sqlite into the site's Cloudflare D1 database.
+      # Secrets: CLOUDFLARE_API_TOKEN (D1 edit), CLOUDFLARE_ACCOUNT_ID, and SITE_REPO_TOKEN
+      # (fine-grained GitHub token, read-only Contents on shaheertiger/BestCarsForSale).
+      - name: Check out the site
+        if: env.CAN_PUBLISH == 'true' && hashFiles('data/all.sqlite') != ''
+        uses: actions/checkout@v4
+        with:
+          repository: shaheertiger/BestCarsForSale
+          ref: ${{ vars.SITE_REF || 'main' }}
+          token: ${{ secrets.SITE_REPO_TOKEN }}
+          path: site
+      - uses: actions/setup-node@v4
+        if: env.CAN_PUBLISH == 'true' && hashFiles('data/all.sqlite') != ''
+        with:
+          node-version: 22
+      - name: Publish to BestCarsForSale.ca
+        if: env.CAN_PUBLISH == 'true' && hashFiles('data/all.sqlite') != ''
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: site/scripts/nightly-sync.sh "$GITHUB_WORKSPACE/data/all.sqlite"

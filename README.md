@@ -17,6 +17,9 @@ Nightly crawler that reads Canadian dealer websites and stores their used-car li
 - The SQLite database is kept in the Actions cache, not committed, so listing data stays out of this public repo. Caches unused for 7 days are deleted; the nightly run keeps it alive.
 - Locally: `pip install -r requirements.txt && python crawler.py` → `data/listings.sqlite`. Tests: `python tests/test_crawler.py`.
 
+## Publishing to the site
+After the summary job merges the shards, it loads `data/all.sqlite` into the site's Cloudflare D1 database with the site repo's `scripts/nightly-sync.sh` (which refuses to import if listings fell by more than half). This step runs only when these repository secrets exist: `CLOUDFLARE_API_TOKEN` (D1 edit), `CLOUDFLARE_ACCOUNT_ID`, `SITE_REPO_TOKEN` (read-only access to the site repo). Optional: `SITE_INTERNAL_TOKEN` lets the crawler skip dealers who opted out on the site; variable `SITE_REF` picks the site branch (default `main`).
+
 ## Settings (environment variables)
 `PER_SITE_DELAY` (default 1.5 s between requests to one site) · `MAX_SITES_PARALLEL` (20 dealers at once) · `MAX_PAGES_PER_DEALER` (400 per run) · `CRAWLER_UA`.
 
