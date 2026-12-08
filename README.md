@@ -1,0 +1,24 @@
+# BestCarsUnder.ca dealer crawler (Canada)
+
+Nightly crawler that reads Canadian dealer websites and stores their used-car listings in SQLite.
+
+## How it works
+1. `dealers.csv` lists Canadian dealers (`dealer_id,name,website,province,city`). Rows without a valid province code (ON, QC, BC, AB, MB, SK, NS, NB, NL, PE, YT, NT, NU) are skipped.
+2. For each dealer: read `robots.txt`, find sitemaps, keep vehicle-page URLs.
+3. Fetch only new or changed vehicle pages (sitemap `lastmod`), extract schema.org `Car`/`Vehicle` JSON-LD: VIN, year, make, model, trim, price, km, photo.
+4. Keep CAD-priced listings with a real VIN and a price between $500 and $500,000.
+5. A car missing from the dealer's sitemap for 2 runs is marked `sold` (kept for price history). If more than half a dealer's cars vanish at once, nothing is marked sold and the dealer is flagged `suspicious_drop`.
+
+## Running
+- GitHub Actions runs it every night (Actions tab → "Nightly dealer crawl (Canada)" → Run workflow to start it by hand). The summary table appears on each run's page.
+- The SQLite database is kept in the Actions cache, not committed, so listing data stays out of this public repo. Caches unused for 7 days are deleted; the nightly run keeps it alive.
+- Locally: `pip install -r requirements.txt && python crawler.py` → `data/listings.sqlite`. Tests: `python tests/test_crawler.py`.
+
+## Settings (environment variables)
+`PER_SITE_DELAY` (default 1.5 s between requests to one site) · `MAX_SITES_PARALLEL` (20 dealers at once) · `MAX_PAGES_PER_DEALER` (400 per run) · `CRAWLER_UA`.
+
+## Rules
+- Obeys robots.txt and identifies itself; one request at a time per dealer site.
+- No proxies, no CAPTCHA solving, no marketplace sites (AutoTrader.ca, CarGurus, Kijiji).
+- Honour dealer opt-out requests within 24 hours: delete the row from `dealers.csv`.
+- Link every listing back to the dealer's own page.

@@ -1,0 +1,2 @@
+httpx==0.29.0
+selectolax==1.0.2
