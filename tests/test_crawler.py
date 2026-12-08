@@ -36,18 +36,18 @@ async def run_once(con, stats):
 
 def main():
     db = tempfile.mktemp(suffix=".sqlite"); con = crawler.open_db(db)
-    st = dict(pages_fetched=0, listings_new=0, listings_updated=0, listings_sold=0, errors=0)
+    st = dict(pages_fetched=0, listings_new=0, listings_updated=0, listings_sold=0, errors=0, blocked=0, skipped_time=0)
     asyncio.run(run_once(con, st))
     rows = con.execute("SELECT vin, model, price, km, image, status FROM listings ORDER BY vin").fetchall()
     print("run1", st, rows)
     assert len(rows) == 2, "USD listing must be skipped"
     assert rows[0][4] == "https://dealer.test/img/1.jpg"
-    st2 = dict(pages_fetched=0, listings_new=0, listings_updated=0, listings_sold=0, errors=0)
+    st2 = dict(pages_fetched=0, listings_new=0, listings_updated=0, listings_sold=0, errors=0, blocked=0, skipped_time=0)
     asyncio.run(run_once(con, st2)); print("run2 (nothing changed)", st2)
     assert st2["pages_fetched"] == 0, "unchanged pages must not be refetched"
     STATE["cars"].pop("/used/2018-toyota-rav4-2T3BFREV0JW000002")
     for i in (3, 4):
-        s = dict(pages_fetched=0, listings_new=0, listings_updated=0, listings_sold=0, errors=0)
+        s = dict(pages_fetched=0, listings_new=0, listings_updated=0, listings_sold=0, errors=0, blocked=0, skipped_time=0)
         asyncio.run(run_once(con, s)); print(f"run{i} (RAV4 removed)", s)
     status = dict(con.execute("SELECT model, status FROM listings").fetchall()); print(status)
     assert status == {"Corolla": "live", "RAV4": "sold"}
@@ -73,3 +73,40 @@ v = crawler.extract_vehicle(html, "https://x.ca/en/used-inventory/gmc/sierra/202
 assert v["make"] == "GMC" and v["model"] == "Sierra 2500HD" and v["trim"] == "Denali" and v["body"] == "Pickup", v
 assert v["price"] == 79988 and v["km"] == 21097 and v["year"] == 2024 and crawler.valid_listing(v), v
 print("URL + FIELD TESTS PASSED")
+
+# --- robustness features
+import asyncio as _a
+LISTING = {
+ "/": "<html><a href='/used-vehicles'>Used</a> d2cmedia</html>",
+ "/robots.txt": "User-agent: *\nCrawl-delay: 0\n",
+ "/used-vehicles": "<a href='/used-vehicles/2019-honda-civic-id1001'>Civic</a><a href='/used-vehicles/2020-mazda-cx-5-id1002'>CX-5</a><link rel='next' href='/used-vehicles?page=2'>",
+ "/used-vehicles?page=2": "<a href='/used-vehicles/2017-ford-escape-id1003'>Escape</a>",
+}
+def md_page(vin, price):
+    return f"""<div itemscope itemtype='https://schema.org/Car'><span itemprop='name'>Car</span>
+    <meta itemprop='vehicleIdentificationNumber' content='{vin}'><meta itemprop='brand' content='Honda'>
+    <meta itemprop='model' content='Civic'><meta itemprop='vehicleModelDate' content='2019'>
+    <span itemprop='mileageFromOdometer'>64000</span><meta itemprop='price' content='{price}'><meta itemprop='priceCurrency' content='CAD'></div>"""
+for i, (vin, price) in enumerate([("2HGFC2F59KH000001", 18995), ("JM3KFBCM1L0000002", 24995), ("1FMCU9GD1HU000003", 15995)]):
+    LISTING[["/used-vehicles/2019-honda-civic-id1001", "/used-vehicles/2020-mazda-cx-5-id1002", "/used-vehicles/2017-ford-escape-id1003"][i]] = md_page(vin, price)
+def h2(req):
+    key = req.url.path + (("?" + req.url.query.decode()) if req.url.query else "")
+    if key in LISTING: return httpx.Response(200, text=LISTING[key])
+    return httpx.Response(404, text="nope")
+async def run_listing(con, st):
+    async with httpx.AsyncClient(transport=httpx.MockTransport(h2), follow_redirects=True) as c:
+        await crawler.crawl_dealer(c, con, crawler.Dealer("listing.test", "Listing Honda", "https://listing.test", "ON", "Ottawa"), st)
+con2 = crawler.open_db(tempfile.mktemp(suffix=".sqlite"))
+st = dict(pages_fetched=0, listings_new=0, listings_updated=0, listings_sold=0, errors=0, blocked=0, skipped_time=0)
+_a.run(run_listing(con2, st))
+n = con2.execute("SELECT COUNT(*) FROM listings").fetchone()[0]; print("listing fallback + microdata:", st, n)
+assert n == 3, "listing-page fallback with pagination + microdata should find 3 cars"
+def h3(req): return httpx.Response(403, text="Forbidden")
+async def run_blocked(con, st):
+    async with httpx.AsyncClient(transport=httpx.MockTransport(h3), follow_redirects=True) as c:
+        await crawler.crawl_dealer(c, con, crawler.Dealer("blocked.test", "Blocked Ford", "https://blocked.test", "ON", ""), st)
+_a.run(run_blocked(con2, st))
+row = con2.execute("SELECT last_status FROM dealers WHERE dealer_id='blocked.test'").fetchone()
+assert row[0] == "blocked:403" and st["blocked"] == 1, row
+assert len({crawler.shard_of(f"d{i}", 4) for i in range(40)}) == 4
+print("ROBUSTNESS TESTS PASSED")
