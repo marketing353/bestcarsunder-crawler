@@ -31,8 +31,8 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: data
-          key: listings-db-${{ github.run_id }}
-          restore-keys: listings-db-
+          key: listings-db-v2-${{ github.run_id }}
+          restore-keys: listings-db-v2-
 
       - name: Crawl dealers
         env:
@@ -44,4 +44,4 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: data
-          key: listings-db-${{ github.run_id }}
+          key: listings-db-v2-${{ github.run_id }}
